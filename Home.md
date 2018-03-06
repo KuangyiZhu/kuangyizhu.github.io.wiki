@@ -12,7 +12,7 @@
 * JVM assembly
 * thread sched
 * mmap
-* c++ analyze and optimize
+* c++ analyze and optimize static 
 * c++ 11
 * hash
 * trees
