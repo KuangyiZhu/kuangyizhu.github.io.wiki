@@ -13,3 +13,7 @@
 * thread sched
 * mmap
 * c++ analyze
+* c++ 11
+* hash
+* trees
+* disk ios
