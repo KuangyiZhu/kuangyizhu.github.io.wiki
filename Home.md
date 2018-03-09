@@ -15,6 +15,7 @@
 * c++ analyze and optimize static 
 * c++ 11
 * hash
+ http://blog.csdn.net/hengyunabc/article/details/5914934 3 hash
 * trees
 * disk ios
 * micro service, shared memory, tmpfs, shm
