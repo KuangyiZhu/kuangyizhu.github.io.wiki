@@ -17,4 +17,4 @@
 * hash
 * trees
 * disk ios
-* micro service, shared memory
+* micro service, shared memory, tmpfs, shm
