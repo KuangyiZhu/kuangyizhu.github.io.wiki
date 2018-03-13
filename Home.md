@@ -19,4 +19,6 @@
 * 存储优化
 * trees
 * disk ios
+ - ssd 读写优化
+ - 硬盘读写优化
 * micro service, shared memory, tmpfs, shm, perf
