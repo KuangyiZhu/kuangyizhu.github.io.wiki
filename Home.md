@@ -16,6 +16,7 @@
 * c++ 11
 * hash
  http://blog.csdn.net/hengyunabc/article/details/5914934 3 hash
+* 存储优化
 * trees
 * disk ios
 * micro service, shared memory, tmpfs, shm, perf
