@@ -23,3 +23,4 @@ https://www.zhihu.com/question/19719997
  - ssd 读写优化
  - 硬盘读写优化
 * micro service, shared memory, tmpfs, shm, perf
+* blocking queue sorting, thread safe hash table hash map
