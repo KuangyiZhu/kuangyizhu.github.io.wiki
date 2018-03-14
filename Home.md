@@ -11,7 +11,7 @@
 * KVM performance
 * JVM assembly
 * thread sched
-* mmap
+* mmap, zero-copy
 * c++ analyze and optimize static 
 * c++ 11
 * 存储优化
