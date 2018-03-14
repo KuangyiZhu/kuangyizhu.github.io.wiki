@@ -14,8 +14,6 @@
 * mmap
 * c++ analyze and optimize static 
 * c++ 11
-* hash
- http://blog.csdn.net/hengyunabc/article/details/5914934 3 hash
 * 存储优化
 https://www.zhihu.com/question/19719997
 * trees
